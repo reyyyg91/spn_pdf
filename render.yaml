@@ -1,0 +1,16 @@
+# Contoh deploy di Render (https://render.com)
+# Buat "Blueprint" dari repo atau salin manual ke Dashboard.
+services:
+  - type: web
+    name: spn-pdf
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "8000"
+    disk:
+      name: spn-storage
+      mountPath: /app/storage
+      sizeGB: 10

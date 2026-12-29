@@ -1,0 +1,2 @@
+docker/entrypoint.sh text eol=lf
+deploy/oracle-setup.sh text eol=lf

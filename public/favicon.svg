@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="SPN PDF">
+  <rect width="32" height="32" rx="8" fill="#0f5f5c"/>
+  <path d="M9 7h10l4 4v14H9V7z" fill="#f4f7f7"/>
+  <path d="M19 7v4h4" fill="#c5d9d8"/>
+  <path d="M12 16h8M12 19.5h8M12 23h5" stroke="#0f5f5c" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
